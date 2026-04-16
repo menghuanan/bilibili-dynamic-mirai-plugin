@@ -122,6 +122,9 @@ run/
 # Local Test Launch point
 src/test/kotlin/RunTerminal.kt
 
+# Local git worktrees
+.worktrees/
+
 # Mirai console files with direct bootstrap
 /debug-sandbox/config
 /debug-sandbox/data
